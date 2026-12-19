@@ -2,7 +2,7 @@
   <PropertyGroup>
     <RepositoryUrl>https://github.com/Abderrelmsd/Tally</RepositoryUrl>
     <PackageProjectUrl>https://github.com/Abderrelmsd/Tally</PackageProjectUrl>
-    <PackageId>abderrelmsd.Tally</PackageId>
+    <PackageId>Abderrelmsd.Tally</PackageId>
     <Description>Usage-event ingestion and aggregation feeding billing: buffered writes, hourly/daily rollups, current-period queries, threshold events on Mesh.</Description>
     <PackageTags>dotnet;csharp;metering;usage-based-billing;billing;aggregation</PackageTags>
     <RootNamespace>Tally</RootNamespace>
@@ -12,8 +12,8 @@
     <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.12" />
     <PackageReference Include="Microsoft.Extensions.Options" Version="10.0.12" />
     <PackageReference Include="Microsoft.Extensions.Options.DataAnnotations" Version="10.0.12" />
-    <PackageReference Include="abderrelmsd.Bedrock" Version="0.4.1" />
-    <PackageReference Include="abderrelmsd.Mesh" Version="0.1.0" />
+    <PackageReference Include="Abderrelmsd.Bedrock" Version="0.4.1" />
+    <PackageReference Include="Abderrelmsd.Mesh" Version="0.1.0" />
     <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="10.0.12" />
   </ItemGroup>
   <ItemGroup>
