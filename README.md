@@ -7,7 +7,7 @@ Use it whenever you charge for, or cap, how much a tenant uses.
 ## Install
 
 ```bash
-dotnet add package Tally
+dotnet add package abderrelmsd.Tally
 ```
 
 ## Quick start
