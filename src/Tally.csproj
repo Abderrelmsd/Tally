@@ -4,6 +4,7 @@
     <PackageProjectUrl>https://github.com/Abderrelmsd/Tally</PackageProjectUrl>
     <PackageId>Tally</PackageId>
     <Description>Usage-event ingestion and aggregation feeding billing: buffered writes, hourly/daily rollups, current-period queries, threshold events on Mesh.</Description>
+    <PackageTags>dotnet;csharp;metering;usage-based-billing;billing;aggregation</PackageTags>
     <RootNamespace>Tally</RootNamespace>
   </PropertyGroup>
   <ItemGroup>
